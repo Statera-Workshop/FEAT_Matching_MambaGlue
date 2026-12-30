@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "fm_mambaglue_model.pth",
+      "run": "fm_mambaglue",
+      "sha256": "05db7885460456026683bafdeae351e25dc32928177d3a79f8279ae7db272489",
+      "mb": 6.9
+    }
+  ]
+}
